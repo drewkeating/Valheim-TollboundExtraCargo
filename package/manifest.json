@@ -1,0 +1,11 @@
+﻿{
+    "name": "TollboundExtraCargo",
+    "version_number": "1.0.0",
+    "website_url": "https://github.com/drewkeating/Valheim-TollboundExtraCargo",
+    "description": "Gives other mods' items a Tollbound cargo tier so they cross biome portals like that tier's own ore. Server-controlled list.",
+    "dependencies": [
+        "denikson-BepInExPack_Valheim-5.4.2360",
+        "ValheimModding-Jotunn-2.30.2",
+        "RAGEmedia-Tollbound-1.0.4"
+    ]
+}
