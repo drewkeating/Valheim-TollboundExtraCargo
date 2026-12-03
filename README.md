@@ -1,6 +1,6 @@
 ﻿# TollboundExtraCargo
 
-Lets items from other mods cross [Tollbound](https://thunderstore.io/c/valheim/p/RAGEmedia/Tollbound/) biome portals.
+Lets items from other mods cross [Tollbound](https://valheim.hexium.gg/mods/RAGEmedia/Tollbound) biome portals.
 
 Tollbound refuses any non-teleportable item it has no cargo tier for. This mod adds the items you list to a Tollbound tier of your choice, and they then behave exactly like that tier's own ore: its toll, its portal ceiling, and its in-transit loss chance until that tier's boss is dead. By default Silica Ore is carried like Copper and Tin (**Black Forest**, the Elder) and Bloodgold and Petrified Tissue like Flametal (**Ashlands**, Fader). Ordinary portals still refuse them.
 
